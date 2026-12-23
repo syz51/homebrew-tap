@@ -5,23 +5,23 @@ class AgentDesktop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/syz51/agent-desktop/releases/download/v0.3.0/agent-desktop-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "77802d08ce9a6f2e9807ff3afd7e1ce18bca695e533fc66d1e5c5e8e1cab77a8"
+      url "https://github.com/syz51/agent-desktop/releases/download/v0.4.11/agent-desktop-0.4.11-aarch64-apple-darwin.tar.gz"
+      sha256 "22509c2d0fa55fc70a38417c3f927bb3b586ed7f82d66fb02bab6ddf8e92434b"
     end
     on_intel do
-      url "https://github.com/syz51/agent-desktop/releases/download/v0.3.0/agent-desktop-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "12412cc99966bb62124a9bd8075b3dde3a202fe08232559723688c5ba244ccec"
+      url "https://github.com/syz51/agent-desktop/releases/download/v0.4.11/agent-desktop-0.4.11-x86_64-apple-darwin.tar.gz"
+      sha256 "ec7bfae25b8760ab4c16fbe491d8ad090e230f86eaa7a4e9d4cdc83b676bbe77"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/syz51/agent-desktop/releases/download/v0.3.0/agent-desktop-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d0be20ed560ea4462d1e3c17a062c13354e9ba229a350ef35173e60b83fd5d9a"
+      url "https://github.com/syz51/agent-desktop/releases/download/v0.4.11/agent-desktop-0.4.11-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e2b87ef952ab5315b0dbfb1d304fe98a7d77a3274cffb6c25ad1761e7962778a"
     end
     on_intel do
-      url "https://github.com/syz51/agent-desktop/releases/download/v0.3.0/agent-desktop-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9e3eede2f4c23740d72e82d96061b7a73e4bc49a7273e0b4328f8cdd72c073c2"
+      url "https://github.com/syz51/agent-desktop/releases/download/v0.4.11/agent-desktop-0.4.11-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9d872ec6340cd579ee2f2e9ac1c4bfcf784289ec20b9d4b81475b087ccb659dc"
     end
   end
 
@@ -41,8 +41,8 @@ class AgentDesktop < Formula
   end
 
   test do
-    assert_match "desktop 0.3.0", shell_output("#{bin}/desktop --version")
-    assert_match "desktopd 0.3.0", shell_output("#{bin}/desktopd --version")
+    assert_match "desktop 0.4.11", shell_output("#{bin}/desktop --version")
+    assert_match "desktopd 0.4.11", shell_output("#{bin}/desktopd --version")
     assert_match "Usage:", shell_output("#{bin}/desktop --help")
     assert_match "Usage:", shell_output("#{bin}/desktopd --help")
   end
