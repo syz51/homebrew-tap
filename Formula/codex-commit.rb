@@ -7,12 +7,12 @@ class CodexCommit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/syz51/codex-commit/releases/download/v0.6.11/codex-commit-v0.6.11-aarch64-apple-darwin.tar.gz"
-      sha256 "68af18a0ec2ee6c732b64b42aa098782e71ddb907325e10f01c287b25f1125ad"
+      url "https://github.com/syz51/codex-commit/releases/download/v0.6.13/codex-commit-v0.6.13-aarch64-apple-darwin.tar.gz"
+      sha256 "74bf2c9f48d70166f82d73596f24e1ce80fa1609204d888528df963537bbdd17"
     end
     on_intel do
-      url "https://github.com/syz51/codex-commit/releases/download/v0.6.11/codex-commit-v0.6.11-x86_64-apple-darwin.tar.gz"
-      sha256 "52b5b384d20ab85f707d46ae5d9e38b7ef1b32bd3476f7a74994e1cd8898cbf7"
+      url "https://github.com/syz51/codex-commit/releases/download/v0.6.13/codex-commit-v0.6.13-x86_64-apple-darwin.tar.gz"
+      sha256 "b0a06a6db8b2e4e9a551603e5a9bc5d550508ef3f63255e1d11f7037b90124a8"
     end
   end
 
@@ -30,7 +30,7 @@ class CodexCommit < Formula
   end
 
   test do
-    assert_match "codex-commit 0.6.11", shell_output("#{bin}/codex-commit --version")
+    assert_match "codex-commit 0.6.13", shell_output("#{bin}/codex-commit --version")
     assert_match "Usage:", shell_output("#{bin}/codex-commit --help")
     assert_match "#compdef codex-commit", (zsh_completion/"_codex-commit").read
     assert_match "--push", (zsh_completion/"_codex-commit").read
